@@ -58,7 +58,24 @@ function setupContactForm() {
   });
 }
 
+
+function showBrowserInfo() {
+  const el = document.getElementById("browser-info");
+  if (!el) return;
+
+  const ua = navigator.userAgent;
+  let browser = "Unknown browser";
+
+  if (ua.includes("Edg/")) browser = "Microsoft Edge";
+  else if (ua.includes("Chrome/") && !ua.includes("Edg/")) browser = "Google Chrome";
+  else if (ua.includes("Firefox/")) browser = "Mozilla Firefox";
+  else if (ua.includes("Safari/") && !ua.includes("Chrome/")) browser = "Safari";
+
+  el.textContent = `Detected browser: ${browser}.`;
+}
+
 trackPageView();
 setupCtaTracking();
 setupContactForm();
 updateMetricsDisplay();
+showBrowserInfo();

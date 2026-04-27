@@ -80,3 +80,9 @@ Then open `http://localhost:8000`.
 - [FastAPI Documentation](https://fastapi.tiangolo.com/) — Python API framework docs
 - [FastAPI GitHub Repository](https://github.com/fastapi/fastapi) — FastAPI source code and examples
 - [GitHub Docs](https://docs.github.com/) — collaboration and project management docs
+
+
+## Browser web checks
+- Verify Home/About/Contact render in Chrome, Edge, Firefox, and Safari.
+- Confirm CTA and contact form validation work with JavaScript enabled.
+- Confirm layout remains readable on mobile-width browser windows.
