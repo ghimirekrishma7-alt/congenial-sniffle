@@ -57,6 +57,19 @@ Ship a lightweight, trustworthy website that helps first-time visitors understan
 - **Week 1:** finalize copy, wireframes, and visual direction
 - **Week 2:** implement pages, QA mobile/responsive behavior, publish, and record baseline metrics
 
+## Demo website files
+- `index.html` — Home page with value proposition, CTA, and local metrics note.
+- `about.html` — About page with mission/story content.
+- `contact.html` — Contact form with validation and confirmation message.
+- `styles.css` — Shared styling and responsive layout rules.
+- `script.js` — Local metrics tracking + contact form behavior.
+
+## Run locally
+```bash
+python3 -m http.server 8000
+```
+Then open `http://localhost:8000`.
+
 ## Helpful websites
 - [MDN Web Docs](https://developer.mozilla.org/) — HTML, CSS, and JavaScript reference
 - [freeCodeCamp](https://www.freecodecamp.org/) — beginner-friendly web tutorials
